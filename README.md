@@ -1,6 +1,4 @@
-# [Programmets namn]
-
-Jensomatic DVD-esque screensaver
+# [Jensomatic DVD-esque screensaver]
 
 ## Målgrupp
 
