@@ -1,6 +1,6 @@
 import pygame
 
-
+## Native screen resolution window rezise
 pygame.init()
 info = pygame.display.Info()
 
